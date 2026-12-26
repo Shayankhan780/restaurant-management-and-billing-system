@@ -1,3 +1,4 @@
+HEAD
 \# Smart Restaurant Management System
 
 
@@ -102,3 +103,7 @@ Muhammad Shayan
 
 
 
+
+# restaurant-management-and-billing-system
+A menu-driven restaurant management and billing system developed in C, featuring food ordering, order management, GST calculation, card discounts, and admin login.
+5e92fbc90b91adf5b7d737509495dca40fa7b216
